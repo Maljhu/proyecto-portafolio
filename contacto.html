@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta a Mateo López para consultas o colaboraciones">
+    <title>Contacto | Portafolio de Mateo López</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Portafolio de Mateo López</h1>
+        <p>Contáctame.</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="proyectos.html">Proyectos destacados</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Contacto</h2>
+        <p>¿Tienes una pregunta o una propuesta de colaboración? Escríbeme.</p>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Formulario de contacto</legend>
+                <p>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>
+                <p>
+                    <label for="correo">Correo electrónico:</label><br>
+                    <input type="email" id="correo" name="correo" required>
+                </p>
+                <p>
+                    <label for="asunto">Asunto:</label><br>
+                    <select id="asunto" name="asunto">
+                        <option>Consulta</option>
+                        <option>Colaboración</option>
+                        <option>Oferta laboral</option>
+                        <option>Otro</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
+                </p>
+                <p><button type="submit">Enviar</button></p>
+            </fieldset>
+        </form>
+        <section aria-labelledby="otros-medios">
+            <h3 id="otros-medios">Otros medios</h3>
+            <address>
+                <a href="mailto:mlopezf2@est.ups.edu.ec">mlopezf2@est.ups.edu.ec</a><br>
+                <a href="https://www.linkedin.com/in/mateo" target="_blank" rel="noopener">LinkedIn</a>
+            </address>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Mateo López. Todos los derechos reservados</p>
+        <p>Última actualización: <time datetime="2026-11-28">28 de noviembre de 2026</time></p>
+    </footer>
+</body>
+</html>
