@@ -6,6 +6,7 @@
     <meta name="description" content="Contacta a Mateo López para consultas o colaboraciones">
     <title>Contacto | Portafolio de Mateo López</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="java/validación.js" defer></script>
 </head>
 <body>
     <header>
@@ -24,7 +25,9 @@
     <main>
         <h2>Contacto</h2>
         <p>¿Tienes una pregunta o una propuesta de colaboración? Escríbeme.</p>
-        <form action="#" method="post">
+        
+        <!-- Se agrega id y novalidate para que mande el modal de JS -->
+        <form id="form-contacto" action="#" method="post" novalidate>
             <fieldset>
                 <legend>Formulario de contacto</legend>
                 <p>
@@ -44,6 +47,35 @@
                         <option>Otro</option>
                     </select>
                 </p>
+
+                <!-- 3 opciones tipo choice (radio): elegir 1 -->
+                <fieldset>
+                    <legend>¿Cómo prefieres que te responda? (elige 1)</legend>
+                    <label class="opcion">
+                        <input type="radio" name="respuesta" value="correo"> Correo electrónico
+                    </label>
+                    <label class="opcion">
+                        <input type="radio" name="respuesta" value="llamada"> Llamada telefónica
+                    </label>
+                    <label class="opcion">
+                        <input type="radio" name="respuesta" value="videollamada"> Videollamada
+                    </label>
+                </fieldset>
+
+                <!-- 3 opciones tipo checkbox: elegir al menos 2 -->
+                <fieldset>
+                    <legend>Temas de interés (elige al menos 2)</legend>
+                    <label class="opcion">
+                        <input type="checkbox" name="intereses" value="web"> Desarrollo web
+                    </label>
+                    <label class="opcion">
+                        <input type="checkbox" name="intereses" value="diseno"> Diseño UI/UX
+                    </label>
+                    <label class="opcion">
+                        <input type="checkbox" name="intereses" value="colaboracion"> Colaboración en proyectos
+                    </label>
+                </fieldset>
+
                 <p>
                     <label for="mensaje">Mensaje:</label><br>
                     <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
@@ -51,6 +83,7 @@
                 <p><button type="submit">Enviar</button></p>
             </fieldset>
         </form>
+
         <section>
             <h3>Otros medios</h3>
             <address>
@@ -59,8 +92,21 @@
             </address>
         </section>
     </main>
+
+    <!-- Ventana modal usando los estilos ya definidos en estilos.css -->
+    <dialog id="modal-errores">
+        <div class="modal-cabecera">
+            <h2>Revisa el formulario</h2>
+        </div>
+        <div class="modal-cuerpo">
+            <p>Por favor corrige lo siguiente antes de enviar:</p>
+            <ul id="lista-errores"></ul>
+            <button type="button" id="cerrar-modal">Entendido</button>
+        </div>
+    </dialog>
+
     <footer>
-        <p>&copy; 2026 Mateo López. Todos los derechos reservados</p>
+        <p>© 2026 Mateo López. Todos los derechos reservados</p>
         <p>Última actualización: <time datetime="2026-12-02">02 de diciembre de 2026</time></p>
     </footer>
 </body>
